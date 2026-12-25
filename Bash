@@ -1,0 +1,11 @@
+# 1. Переходим в main и скачиваем последние изменения
+git checkout main
+git pull origin main
+
+# 2. Создаем 3 ветки для каждого участника
+git branch feature/dev-1
+git branch feature/dev-2
+git branch feature/dev-3
+
+# 3. Отправляем все созданные ветки в общий репозиторий
+git push origin feature/dev-1 feature/dev-2 feature/dev-3
