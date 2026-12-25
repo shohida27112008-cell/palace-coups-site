@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цена короны | Дворцовые бури</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&family=Yeseva+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/price%20of%20the%20crown.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="logo-area">
+            <span class="burger-menu">≡</span>
+            <a href="index.html" class="logo">ДВОРЦОВЫЕ БУРИ</a>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <span class="separator">|</span>
+            <a href="chronology.html">Хронология</a>
+            <span class="separator">|</span>
+            <a href="person.html">Участники</a>
+            <span class="separator">|</span>
+            <a href="price%20of%20the%20crown.html" class="active">Цена короны</a>
+            <span class="separator">|</span>
+            <a href="Myth%20and%20Truth.html">Миф и Реальность</a>
+            <span class="separator">|</span>
+            <a href="V.Political.html">Внешняя политика</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="section">
+        <div class="container">
+            <h1 class="main-title">Цена короны</h1>
+            <p class="intro-text">За каждой сменой власти стояла своя цена. Пока монархи и фавориты делили трон, жизнь целых сословий менялась до неузнаваемости. Узнайте, кому перевороты принесли золото, а кому — новые цепи, и примерьте корону на себя.</p>
+
+            <!-- =====================================================
+                 ИГРА: ПРИМЕРЬ КОРОНУ (ЧИСТЫЙ CSS, БЕЗ JS)
+                 ===================================================== -->
+            <div class="game-section">
+                <h2 class="block-title text-accent">Испытание короны: что бы выбрал ты?</h2>
+                <p class="game-intro">Ты оказываешься на месте правителя в решающий момент эпохи. Нажми на один из вариантов — и узнаешь, к чему привело бы твоё решение.</p>
+
+                <!-- Сценарий 1: Екатерина I -->
+                <div class="ruler-card">
+                    <input type="radio" name="r1" id="r1-a" class="game-radio">
+                    <input type="radio" name="r1" id="r1-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1725 год</span>
+                        <h3>Екатерина I</h3>
+                        <p>Пётр I умер, не оставив завещания. Старая знать хочет видеть царём малолетнего Петра Алексеевича. Меншиков и гвардия предлагают корону тебе — вдове императора. Твои действия?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r1-a" class="choice-btn">Опираться на Меншикова и гвардию</label>
+                        <label for="r1-b" class="choice-btn">Уступить старой знати и уйти в тень</label>
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Ты на троне!</strong> Гвардейские полки поддержали тебя. Ты стала первой женщиной во главе Российской империи, но фактическая власть — в руках Меншикова.
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Старая знать не успокоилась.</strong> Гвардия всё равно вывела тебя к дворцу, но без твёрдой опоры на Меншикова твоё правление началось бы с хаоса и заговоров.
+                    </div>
+                </div>
+
+                <!-- Сценарий 2: Пётр II -->
+                <div class="ruler-card">
+                    <input type="radio" name="r2" id="r2-a" class="game-radio">
+                    <input type="radio" name="r2" id="r2-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1727 год</span>
+                        <h3>Пётр II</h3>
+                        <p>Тебе 11 лет. Меншиков хочет женить тебя на своей дочери и управлять империей через тебя. Князья Долгорукие зовут на охоту и обещают свободу. Кого послушаешь?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r2-a" class="choice-btn">Согласиться на брак с дочерью Меншикова</label>
+                        <label for="r2-b" class="choice-btn">Сблизиться с Долгорукими и сослать Меншикова</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Меншиков контролирует каждый шаг.</strong> Ты остаёшься заложником его власти, а двор ропщет на всесильного временщика.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Меншиков пал!</strong> Ты отправил его в Берёзов. Но власть всё равно ушла к Долгоруким — а вместо учёбы теперь бесконечная охота.
+                    </div>
+                </div>
+
+                <!-- Сценарий 3: Анна Иоанновна -->
+                <div class="ruler-card">
+                    <input type="radio" name="r3" id="r3-a" class="game-radio">
+                    <input type="radio" name="r3" id="r3-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1730 год</span>
+                        <h3>Анна Иоанновна</h3>
+                        <p>Верховный тайный совет приглашает тебя на престол, но с «Кондициями» — условиями, урезающими самодержавие в пользу аристократов. Что выберешь?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r3-a" class="choice-btn">Принять Кондиции и править по указке Совета</label>
+                        <label for="r3-b" class="choice-btn">Разорвать Кондиции и править единолично</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Власть у Верховного совета.</strong> Ты остаёшься фигурой на троне, а страной правят Голицыны и Долгорукие. Дворянство недовольно, гвардия ворчит.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Самодержавие восстановлено!</strong> Дворянство и гвардия поддержали тебя. Ты разорвала Кондиции и стала полновластной императрицей (но рядом с тобой — Эрнст Бирон).
+                    </div>
+                </div>
+
+                <!-- Сценарий 4: Анна Леопольдовна -->
+                <div class="ruler-card">
+                    <input type="radio" name="r4" id="r4-a" class="game-radio">
+                    <input type="radio" name="r4" id="r4-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1740 год</span>
+                        <h3>Анна Леопольдовна</h3>
+                        <p>Твой сын Иван VI — младенец-император. Регентом назначен всесильный Бирон, но он уже всем надоел. Гвардия ждёт твоего слова. Твои действия?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r4-a" class="choice-btn">Оставить Бирона регентом</label>
+                        <label for="r4-b" class="choice-btn">Арестовать Бирона и взять власть самой</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Бирон правит Россией.</strong> Ты живёшь в тени его власти, а недовольство растёт с каждым днём.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Регент свергнут!</strong> Ты взяла власть при младенце-императоре. Но гвардия всё ещё недовольна, а по коридорам всё чаще шепчут имя Елизаветы Петровны...
+                    </div>
+                </div>
+
+                <!-- Сценарий 5: Елизавета Петровна -->
+                <div class="ruler-card">
+                    <input type="radio" name="r5" id="r5-a" class="game-radio">
+                    <input type="radio" name="r5" id="r5-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1741 год</span>
+                        <h3>Елизавета Петровна</h3>
+                        <p>Ты — дочь Петра Великого. У власти сидят «немцы» и Брауншвейгская династия. Гвардейцы устали от муштры и готовы идти за тобой. Что выберешь?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r5-a" class="choice-btn">Тихо жить в тени и ждать своей судьбы</label>
+                        <label for="r5-b" class="choice-btn">Ночью повести гвардию на Зимний дворец</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Подозрения растут.</strong> Анна Леопольдовна всё сильнее боится твоего влияния — и в любой момент может отправить тебя в монастырь.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Переворот удался!</strong> Гренадеры Преображенского полка на руках внесли тебя в Зимний дворец. Иван VI арестован, а ты — императрица на 20 лет!
+                    </div>
+                </div>
+
+                <!-- Сценарий 6: Пётр III -->
+                <div class="ruler-card">
+                    <input type="radio" name="r6" id="r6-a" class="game-radio">
+                    <input type="radio" name="r6" id="r6-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1762 год</span>
+                        <h3>Пётр III</h3>
+                        <p>Ты на престоле всего полгода. Гвардия недовольна твоим преклонением перед Пруссией, элита — резкими указами, а жена Екатерина собирает вокруг себя сторонников. Твой шаг?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r6-a" class="choice-btn">Продолжать реформы и игнорировать ропот</label>
+                        <label for="r6-b" class="choice-btn">Прислушаться к гвардии и примириться с женой</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Заговор созрел.</strong> Гвардия и братья Орловы свергают тебя. Ты теряешь трон через полгода после коронации.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Корона удержана (альтернативная история).</strong> Ты смягчил гвардию и сохранил власть, но Манифест о вольности дворянства всё равно останется твоим главным следом в истории.
+                    </div>
+                </div>
+
+                <!-- Сценарий 7: Екатерина II -->
+                <div class="ruler-card">
+                    <input type="radio" name="r7" id="r7-a" class="game-radio">
+                    <input type="radio" name="r7" id="r7-b" class="game-radio">
+                    <div class="ruler-header">
+                        <span class="ruler-year">1762 год</span>
+                        <h3>Екатерина II</h3>
+                        <p>Твой муж Пётр III теряет поддержку всех. Братья Орловы и гвардейские полки готовы поддержать тебя. Что выберешь?</p>
+                    </div>
+                    <div class="game-choices">
+                        <label for="r7-a" class="choice-btn">Смириться с ролью жены императора</label>
+                        <label for="r7-b" class="choice-btn">Принять поддержку гвардии и свергнуть мужа</label>
+                    </div>
+                    <div class="game-outcome outcome-bad">
+                        <strong>Судьба жены свергнутого императора.</strong> После падения Петра III тебя ждёт монастырь или ссылка.
+                    </div>
+                    <div class="game-outcome outcome-good">
+                        <strong>Начало «золотого века»!</strong> Гвардия провозглашает тебя императрицей. Впереди — 34 года правления, присоединение Крыма и Новороссии, расцвет науки и культуры.
+                    </div>
+                </div>
+            </div>
+
+            <!-- =====================================================
+                 СОСЛОВИЯ (существующий блок)
+                 ===================================================== -->
+            <h2 class="block-title text-accent">Кому досталась корона, а кому — расплата</h2>
+
+            <div class="estates-grid">
+                <div class="estate-card">
+                    <div class="estate-header"><span class="estate-icon">👑</span><h3>Дворянство</h3></div>
+                    <div class="estate-sub">Золотой век сословия</div>
+                    <ul class="estate-list">
+                        <li><strong>1730 г.</strong> — отмена указа о единонаследии: имения можно делить между наследниками.</li>
+                        <li><strong>1736 г.</strong> — срок обязательной службы ограничен 25 годами.</li>
+                        <li><strong>1762 г.</strong> — Манифест о вольности дворянства: полное освобождение от службы.</li>
+                    </ul>
+                    <p class="estate-summary">Каждый новый правитель заигрывал с дворянами, чтобы удержать трон. В итоге сословие получило максимум привилегий и превратилось в мощную элиту.</p>
+                </div>
+
+                <div class="estate-card">
+                    <div class="estate-header"><span class="estate-icon">⚔️</span><h3>Гвардия</h3></div>
+                    <div class="estate-sub">Из защитников — в вершители судеб</div>
+                    <ul class="estate-list">
+                        <li><strong>1725 г.</strong> — Преображенский и Семёновский полки возводят Екатерину I.</li>
+                        <li><strong>1741 г.</strong> — гвардейские низы приводят к власти Елизавету Петровну.</li>
+                        <li><strong>1762 г.</strong> — братья Орловы и верные полки свергают Петра III.</li>
+                    </ul>
+                    <p class="estate-summary">Переворот стал для гвардейцев социальным лифтом: земли, деньги и карьера. Но и они превратились в инструмент в руках честолюбивых фаворитов.</p>
+                </div>
+
+                <div class="estate-card">
+                    <div class="estate-header"><span class="estate-icon">⛓️</span><h3>Крестьянство</h3></div>
+                    <div class="estate-sub">Расплата за чужие амбиции</div>
+                    <ul class="estate-list">
+                        <li><strong>1736 г.</strong> — бродячих людей приравняли к крепостным.</li>
+                        <li><strong>1760 г.</strong> — помещики получили право ссылать крестьян в Сибирь.</li>
+                        <li><strong>Налоги</strong> — рост бремени из-за содержания армии и двора.</li>
+                    </ul>
+                    <p class="estate-summary">Пока дворяне получали свободы, крепостная зависимость становилась всё жёстче. Для простого человека смена монарха означала лишь новое имя на престоле.</p>
+                </div>
+
+                <div class="estate-card">
+                    <div class="estate-header"><span class="estate-icon">🏛️</span><h3>Государственное управление</h3></div>
+                    <div class="estate-sub">Хаос институтов и фаворитизм</div>
+                    <ul class="estate-list">
+                        <li><strong>1726 г.</strong> — создан Верховный тайный совет, подмявший Сенат.</li>
+                        <li><strong>1730 г.</strong> — провал попытки «верховников» ограничить самодержавие.</li>
+                        <li><strong>1731 г.</strong> — учреждена Тайная канцелярия для политического сыска.</li>
+                    </ul>
+                    <p class="estate-summary">Управление страной зависело от личных связей и фаворитов. Каждый новый временщик тянул одеяло на себя, а карательные органы множились.</p>
+                </div>
+            </div>
+
+            <!-- Сферы жизни и историческое значение -->
+            <div class="spheres-wrapper">
+                <div class="spheres-box">
+                    <h2 class="box-title">Сферы жизни</h2>
+
+                    <div class="sphere-item">
+                        <input type="checkbox" id="sphere1" class="sphere-checkbox">
+                        <label for="sphere1" class="sphere-label"><span>👑 Политическая жизнь</span><span class="plus-icon"></span></label>
+                        <div class="sphere-desc"><p>Частая смена монархов и борьба придворных группировок. Самодержавие то пытались ограничить Кондициями (1730), то оно вновь укреплялось при помощи гвардии.</p></div>
+                    </div>
+                    <div class="sphere-item">
+                        <input type="checkbox" id="sphere2" class="sphere-checkbox">
+                        <label for="sphere2" class="sphere-label"><span>🏛️ Гос. Управление</span><span class="plus-icon"></span></label>
+                        <div class="sphere-desc"><p>Появление и упразднение высших органов (Верховный тайный совет, Кабинет министров), усиление роли фаворитов и Тайной канцелярии.</p></div>
+                    </div>
+                    <div class="sphere-item">
+                        <input type="checkbox" id="sphere3" class="sphere-checkbox">
+                        <label for="sphere3" class="sphere-label"><span>👥 Общество и элиты</span><span class="plus-icon"></span></label>
+                        <div class="sphere-desc"><p>Дворянство становится главной опорой трона и получает огромные льготы, тогда как положение крестьян резко ухудшается.</p></div>
+                    </div>
+                    <div class="sphere-item">
+                        <input type="checkbox" id="sphere4" class="sphere-checkbox">
+                        <label for="sphere4" class="sphere-label"><span>🖼️ Культура и искусство</span><span class="plus-icon"></span></label>
+                        <div class="sphere-desc"><p>Расцвет дворцовой архитектуры (барокко Растрелли), развитие портретной живописи, открытие Московского университета (1755) и русского театра.</p></div>
+                    </div>
+                    <div class="sphere-item">
+                        <input type="checkbox" id="sphere5" class="sphere-checkbox">
+                        <label for="sphere5" class="sphere-label"><span>💰 Экономика и быт</span><span class="plus-icon"></span></label>
+                        <div class="sphere-desc"><p>Рост мануфактур, отмена внутренних таможенных пошлин (1753), расширение дворянского землевладения и усиление крепостного гнёта.</p></div>
+                    </div>
+                </div>
+
+                <div class="significance-box">
+                    <h2 class="box-title">Историческое значение</h2>
+                    <p>Эпоха дворцовых бурь 1725–1762 — период частой смены власти в Российской империи, когда на престол восходили Екатерина I, Пётр II, Анна Иоанновна, Елизавета Петровна и Пётр III. Это было время борьбы придворных группировок, усиления роли гвардии и постепенного изменения баланса сил в империи.</p>
+                    <p class="significance-accent">Корона перестала быть недосягаемой: её можно было получить с помощью штыков, денег и интриг.</p>
+                </div>
+            </div>
+
+            <div class="conclusion">
+                <h2 class="block-title text-accent">Итог: цена оказалась высокой</h2>
+                <p>Эпоха переворотов наглядно показала, насколько хрупка власть без закона о престолонаследии. Монархи раздавали права дворянству и опирались на гвардию, что привело к формированию могущественной элиты. Расплатой за блеск короны стали бесправие крестьян и нестабильность государственной системы.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span class="footer-copy">© Дворцовые бури: Российская империя</span>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-link">Источники</a>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-link">Контакты</a>
+    </div>
+</footer>
+
+</body>
+</html>
