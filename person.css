@@ -1,0 +1,275 @@
+
+/* --- СЕТКА FLIP-КАРТОЧЕК --- */
+.participants-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.flip-card {
+    background-color: transparent;
+    height: 430px;
+    perspective: 1200px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    inset: 0;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #8B2C2C;
+    background-color: #4A1E1E;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flip-card:hover .flip-card-front,
+.flip-card:hover .flip-card-back {
+    border-color: var(--accent-gold);
+    box-shadow: 0 12px 30px rgba(139, 44, 44, 0.6);
+}
+
+.flip-card-front {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.portrait-img {
+    width: 100%;
+    height: 78%;
+    object-fit: cover;
+    display: block;
+    background-color: #2A1414;
+}
+
+.name-plate {
+    background-color: #4A1E1E;
+    color: var(--accent-gold);
+    text-align: center;
+    padding: 12px 10px;
+    font-family: var(--font-title);
+    font-size: 19px;
+    height: 22%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #8B2C2C;
+    letter-spacing: 0.5px;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    background-color: #4A1E1E;
+    justify-content: space-between;
+}
+
+.flip-card-back p {
+    padding: 22px 20px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    margin: 0;
+}
+
+/* --- БЛОК ДРЕВА СВЯЗЕЙ --- */
+.relations-tree {
+    margin: 70px 0 40px;
+}
+
+.tree-subtitle {
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: var(--text-main);
+}
+
+/* Легенда: ❤ 🧡 🖤 */
+.relations-legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-bottom: 35px;
+    padding: 14px 22px;
+    background-color: #2A1414;
+    border: 1px solid #8B2C2C;
+    border-radius: 10px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 16px;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.relations-legend span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+/* Основной контейнер древа */
+.relations-scheme {
+    background-color: #4A1E1E;
+    border: 2px solid #8B2C2C;
+    border-radius: 14px;
+    padding: 35px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+/* Строка связи (2 человека + символы между ними) */
+.relation-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background-color: #2A1414;
+    border: 1px solid #5A2525;
+    transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.relation-row:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-gold);
+    background-color: #351919;
+}
+
+/* Человек в древе (портрет + имя) */
+.relation-person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 140px;
+    text-align: center;
+}
+
+.relation-avatar {
+    width: 86px;
+    height: 86px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-gold);
+    background-color: #1E1E1E;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.relation-person:hover .relation-avatar {
+    transform: scale(1.08);
+    box-shadow: 0 0 16px rgba(197, 160, 89, 0.7);
+}
+
+.relation-name {
+    font-family: var(--font-title);
+    font-size: 15px;
+    color: #FFFFFF;
+    line-height: 1.25;
+}
+
+/* Центральная колонка со значками отношений */
+.relation-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 150px;
+    padding: 0 10px;
+}
+
+.relation-symbols {
+    font-size: 28px;
+    letter-spacing: 5px;
+    line-height: 1;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.7));
+}
+
+.relation-label {
+    font-size: 13px;
+    color: var(--accent-gold);
+    text-align: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* --- АДАПТИВ ДЛЯ ПЛАНШЕТОВ И НОУТБУКОВ --- */
+@media (max-width: 1024px) {
+    .participants-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* --- АДАПТИВ ДЛЯ ТЕЛЕФОНОВ / УЗКИХ ЭКРАНОВ --- */
+@media (max-width: 700px) {
+    .participants-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flip-card {
+        height: 400px;
+    }
+
+    .relation-row {
+        gap: 12px;
+        padding: 14px 10px;
+    }
+
+    .relation-person {
+        width: 110px;
+    }
+
+    .relation-avatar {
+        width: 68px;
+        height: 68px;
+    }
+
+    .relation-name {
+        font-size: 13px;
+    }
+
+    .relation-icons {
+        min-width: 110px;
+    }
+
+    .relation-symbols {
+        font-size: 22px;
+    }
+
+    .relation-label {
+        font-size: 11px;
+    }
+}
